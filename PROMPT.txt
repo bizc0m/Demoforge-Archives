@@ -1,0 +1,8 @@
+DEMOFORGE MOTION STUDIO PROMPT CONSOLIDATED
+Single HTML
+Vanilla JS
+Offline
+3 columns
+Audio reactive
+Fonts import
+No fake UI
